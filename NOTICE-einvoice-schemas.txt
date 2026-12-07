@@ -1,0 +1,433 @@
+E-invoice schemas of Awazira.Pdf.EInvoice
+
+Awazira.Pdf embeds eight sets of XML schemas, gzip-compressed and otherwise unmodified, for the
+in-process XSD check of e-invoices (EInvoiceSchemas). The files are kept in
+tests/corpus/open/einvoice-schemas of the source repository, with their sources recorded in
+tests/corpus/manifest.json. Where a file carries its own copyright notice, it is repeated here.
+
+1. UN/CEFACT Cross Industry Invoice D16B (SCRDM subset, uncoupled code lists):
+   CrossIndustryInvoice_100pD16B.xsd and the QualifiedDataType, UnqualifiedDataType and
+   ReusableAggregateBusinessInformationEntity modules.
+
+Copyright (C) UN/CEFACT (2016). All Rights Reserved.
+
+This document and translations of it may be copied and furnished to others, and
+derivative works that comment on or otherwise explain it or assist in its implementation
+may be prepared, copied, published and distributed, in whole or in part, without
+restriction of any kind, provided that the above copyright notice and this paragraph are
+included on all such copies and derivative works. However, this document itself may not
+be modified in any way, such as by removing the copyright notice or references to
+UN/CEFACT, except as needed for the purpose of developing UN/CEFACT specifications, in
+which case the procedures for copyrights defined in the UN/CEFACT Intellectual Property
+Rights document must be followed, or as required to translate it into languages other
+than English.
+
+The limited permissions granted above are perpetual and will not be revoked by UN/CEFACT
+or its successors or assigns.
+
+This document and the information contained herein is provided on an "AS IS" basis and
+UN/CEFACT DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY
+WARRANTY THAT THE USE OF THE INFORMATION HEREIN WILL NOT INFRINGE ANY RIGHTS OR ANY
+IMPLIED WARRANTIES OF MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE.
+
+2. OASIS Universal Business Language 2.1 OS: UBL-Invoice-2.1.xsd, UBL-CreditNote-2.1.xsd,
+   UBL-ApplicationResponse-2.1.xsd and the common modules they import (CommonAggregateComponents, CommonBasicComponents,
+   CommonExtensionComponents, ExtensionContentDataType, QualifiedDataTypes,
+   UnqualifiedDataTypes, CCTS_CCT_SchemaModule). The signature extension modules are not
+   included, so signature extensions are checked laxly.
+
+Copyright (c) OASIS Open 2013. All Rights Reserved.
+
+OASIS takes no position regarding the validity or scope of any intellectual property or
+other rights that might be claimed to pertain to the implementation or use of the
+technology described in this document or the extent to which any license under such
+rights might or might not be available; neither does it represent that it has made any
+effort to identify any such rights. Information on OASIS's procedures with respect to
+rights in OASIS specifications can be found at the OASIS website. Copies of claims of
+rights made available for publication and any assurances of licenses to be made
+available, or the result of an attempt made to obtain a general license or permission
+for the use of such proprietary rights by implementors or users of this specification,
+can be obtained from the OASIS Executive Director.
+
+OASIS invites any interested party to bring to its attention any copyrights, patents or
+patent applications, or other proprietary rights which may cover technology that may be
+required to implement this specification. Please address the information to the OASIS
+Executive Director.
+
+This document and translations of it may be copied and furnished to others, and
+derivative works that comment on or otherwise explain it or assist in its implementation
+may be prepared, copied, published and distributed, in whole or in part, without
+restriction of any kind, provided that the above copyright notice and this paragraph are
+included on all such copies and derivative works. However, this document itself may not
+be modified in any way, such as by removing the copyright notice or references to OASIS,
+except as needed for the purpose of developing OASIS specifications, in which case the
+procedures for copyrights defined in the OASIS Intellectual Property Rights document
+must be followed, or as required to translate it into languages other than English.
+
+The limited permissions granted above are perpetual and will not be revoked by OASIS or
+its successors or assigns.
+
+This document and the information contained herein is provided on an "AS IS" basis and
+OASIS DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY
+WARRANTY THAT THE USE OF THE INFORMATION HEREIN WILL NOT INFRINGE ANY RIGHTS OR ANY
+IMPLIED WARRANTIES OF MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE.
+
+3. Factur-X 1.08 / ZUGFeRD 2.4 profile schemas: Factur-X_1.08_MINIMUM.xsd,
+   Factur-X_1.08_BASICWL.xsd, Factur-X_1.08_BASIC.xsd, Factur-X_1.08_EN16931.xsd and the
+   QualifiedDataType, UnqualifiedDataType and ReusableAggregateBusinessInformationEntity
+   modules of each profile; and the ZUGFeRD 2.5 / Factur-X 1.09.2 EXTENDED profile schema:
+   FACTUR-X_EXTENDED.xsd and its three modules of the same names.
+
+These technical artefacts are published by FNFE-MPE (Forum National de la Facture
+Electronique et des Marches Publics Electroniques) and FeRD (Forum elektronische Rechnung
+Deutschland). FeRD makes the ZUGFeRD technical artefacts (schemas and Schematron) available
+under the Apache License, Version 2.0:
+https://www.ferd-net.de/en/ueber-uns/ressourcen-1/veroeffentlichungen/disclaimer-and-rights-of-use-zugferd
+The specification text itself is not included.
+
+The Factur-X 1.08 files were taken unmodified from a public copy of the official Factur-X
+1.08 package:
+https://github.com/akretion/factur-x/tree/b17c9c29fa803eb9f666426ca9255e227c1ba0ad/facturx/xsd
+The ZUGFeRD 2.5 EXTENDED files were taken unmodified from the copy of the official package in
+the Apache-2.0 Mustang-CLI 2.26.0 artifact (entries schema/ZF_250/EXTENDED/*.xsd):
+https://repo1.maven.org/maven2/org/mustangproject/Mustang-CLI/2.26.0/Mustang-CLI-2.26.0.jar
+They are the Factur-X 1.09.2 EXTENDED schema: apart from the file names in their schemaLocation
+attributes they match the files of the same public copy of the official package as above,
+Factur-X_EXTENDED.xsd, Factur-X_1.09_EXTENDED_*_QualifiedDataType_100.xsd,
+Factur-X_1.09_EXTENDED_*_UnqualifiedDataType_100.xsd and
+Factur-X_1.09.2_EXTENDED_*_ReusableAggregateBusinessInformationEntity_100.xsd:
+https://github.com/akretion/factur-x/tree/8a90b84f67b0eff6a3a8f41317c18451468fe2b9/src/facturx/xsd_and_schematron/facturx-extended
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use these files
+except in compliance with the License. Unless required by applicable law or agreed to in
+writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT
+WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the
+specific language governing permissions and limitations under the License. The full text
+follows.
+
+
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+
+4. ebInterface 4.3, 5.0, 6.0 and 6.1 invoice schemas: ebinterface-4.3.xsd with
+   ebInterfaceExtension-4.3.xsd and ebInterfaceExtension_SV.xsd, ebinterface-5.0.xsd,
+   ebinterface-6.0.xsd and ebinterface-6.1.xsd.
+
+ebInterface is the Austrian e-invoice standard of AUSTRIAPRO (https://www.ebinterface.at).
+The schema files carry no copyright notice of their own. AUSTRIAPRO provides the standard free
+of charge for implementation ("kostenlos fuer die Implementierung", https://www.ebinterface.at).
+Awazira.Pdf records these terms as LicenseRef-AUSTRIAPRO-Free-Implementation.
+
+The files were taken unmodified from the Apache-2.0 library ph-ebinterface, which redistributes
+them. AUSTRIAPRO's own MIT project ebinterface-web (https://github.com/austriapro/ebinterface-web)
+uses that library:
+https://github.com/phax/ph-ebinterface/tree/3aad0f9c755d9b11cac24c083a6ff56104f48d38/src/main/resources/external/schemas/ebinterface
+
+ph-ebinterface is licensed under the Apache License, Version 2.0, whose full text is given
+in section 3 above.
+
+ebInterface 4.3 imports the XML signature namespace without a schema location. Awazira.Pdf adds
+its own small stub schema for that namespace (xmldsig-signature-stub.xsd), which declares only
+the Signature element with lax content. It is not a copy of the W3C XML signature schema.
+
+
+5. UN/CEFACT Cross Industry Invoice D22B (uncoupled code lists):
+   CrossIndustryInvoice_100pD22B.xsd and its QualifiedDataType, UnqualifiedDataType and
+   ReusableAggregateBusinessInformationEntity modules. Awazira.Pdf checks EXTENDED-CTC-FR and
+   other CII D22B files against them.
+
+The files carry no copyright notice of their own. They are UN/CEFACT schemas and fall under the
+UN/CEFACT copyright terms given in section 1 above, which apply to them as to D16B:
+
+Copyright (C) UN/CEFACT. All Rights Reserved.
+
+The files were taken unmodified from the Apache-2.0 library ph-cii, which redistributes the
+UN/CEFACT schemas:
+https://github.com/phax/ph-cii/tree/f0a234dbb324abb0cf10b6f587564f6797aea5b8/ph-cii-d22b/src/main/resources/external/schemas/d22b/cii
+
+ph-cii is licensed under the Apache License, Version 2.0, whose full text is given in section 3
+above.
+
+6. Polish FA(3) e-invoice schema of KSeF, version 1-0E: schemat.xsd and the shared type
+   definitions it imports (StrukturyDanych_v10-0E.xsd, ElementarneTypyDanych_v10-0E.xsd,
+   KodyKrajow_v10-0E.xsd). Awazira.Pdf checks FA(3) files (KsefInvoice) against them.
+
+The files are official materials of the Polish Ministry of Finance (Ministerstwo Finansow),
+published at http://crd.gov.pl/wzor/2025/06/25/13775/schemat.xsd and
+http://crd.gov.pl/xml/schematy/dziedzinowe/mf/2022/01/05/eD/DefinicjeTypy/. Under Art. 4 point 2
+of the Polish Copyright Act, official documents and materials are not subject to copyright. They
+carry no copyright notice of their own.
+
+7. W3C XML Signature schema: UBL-xmldsig-core-schema-2.1.xsd, the OASIS UBL 2.1 OS copy of
+   http://www.w3.org/TR/xmldsig-core/xmldsig-core-schema.xsd. OASIS removed only the PUBLIC and
+   SYSTEM identifiers of the DOCTYPE (UBL 2.1 OS, released 04 November 2013); the file was taken
+   from https://docs.oasis-open.org/ubl/os-UBL-2.1/xsdrt/common/UBL-xmldsig-core-schema-2.1.xsd
+   and is otherwise unmodified.
+
+Copyright 2001 The Internet Society and W3C (Massachusetts Institute of Technology, Institut
+National de Recherche en Informatique et en Automatique, Keio University). All Rights Reserved.
+http://www.w3.org/Consortium/Legal/
+
+The file is governed by the W3C Software Notice and License (1998-07-20):
+
+This W3C work (including software, documents, or other related items) is being provided by the
+copyright holders under the following license. By obtaining, using and/or copying this work,
+you (the licensee) agree that you have read, understood, and will comply with the following
+terms and conditions:
+
+Permission to use, copy, modify, and distribute this software and its documentation, with or
+without modification, for any purpose and without fee or royalty is hereby granted, provided
+that you include the following on ALL copies of the software and documentation or portions
+thereof, including modifications, that you make:
+
+1. The full text of this NOTICE in a location viewable to users of the redistributed or
+   derivative work.
+2. Any pre-existing intellectual property disclaimers, notices, or terms and conditions. If none
+   exist, a short notice of the following form (hypertext is preferred, text is permitted)
+   should be used within the body of any redistributed or derivative code: "Copyright (c)
+   [$date-of-software] World Wide Web Consortium, (Massachusetts Institute of Technology,
+   Institut National de Recherche en Informatique et en Automatique, Keio University). All
+   Rights Reserved. http://www.w3.org/Consortium/Legal/"
+3. Notice of any changes or modifications to the W3C files, including the date changes were
+   made. (We recommend you provide URIs to the location from which the code is derived.)
+
+THIS SOFTWARE AND DOCUMENTATION IS PROVIDED "AS IS," AND COPYRIGHT HOLDERS MAKE NO
+REPRESENTATIONS OR WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO, WARRANTIES OF
+MERCHANTABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE OF THE SOFTWARE OR
+DOCUMENTATION WILL NOT INFRINGE ANY THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR OTHER RIGHTS.
+
+COPYRIGHT HOLDERS WILL NOT BE LIABLE FOR ANY DIRECT, INDIRECT, SPECIAL OR CONSEQUENTIAL DAMAGES
+ARISING OUT OF ANY USE OF THE SOFTWARE OR DOCUMENTATION.
+
+The name and trademarks of copyright holders may NOT be used in advertising or publicity
+pertaining to the software without specific, written prior permission. Title to copyright in
+this software and any associated documentation will at all times remain with copyright holders.
+
+
+8. ETSI EN 319 132-1 XAdES schemas: 1913201-XAdES01903v132.xsd and 1913201-XAdES01903v141.xsd,
+   unmodified, from https://forge.etsi.org/rep/esi/x19_13201_xades (commit
+   01ab58e88086f1b4ec1549cf9905cc63a4b791f7). They are used for the XAdES 1.3.2 and 1.4.1
+   imports of the UBL signature modules.
+
+Copyright 2024 ETSI
+
+Redistribution and use in source and binary forms, with or without modification, are permitted
+provided that the following conditions are met:
+1. Redistributions of source code must retain the above copyright notice, this list of
+   conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice, this list of
+   conditions and the following disclaimer in the documentation and/or other materials provided
+   with the distribution.
+3. Neither the name of the copyright holder nor the names of its contributors may be used to
+   endorse or promote products derived from this software without specific prior written
+   permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR
+IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND
+FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR
+CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR
+OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.
