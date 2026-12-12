@@ -10,3 +10,5 @@ composer require torck/awazira-pdf torck/awazira-pdf-native-osx-x64
 ```
 
 Install the package of the platform that runs PHP. See the LICENSE file for the licence of the library.
+
+Documentation: https://awazira.com/products/pdf/docs/languages/php.html
